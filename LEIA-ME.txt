@@ -1,0 +1,18 @@
+RODA DE RADIO - plugin do ViceHook para GTA VI (Xbox 1.0.2.1, Vodka + ViceHook)
+A roda de radio do GTA V no GTA VI, com o Spotify como estacao.
+
+PRECISA DE
+- GTA VI 1.0.2.1 no PC com Vodka
+- ViceHook (ViceHook.dll na pasta mods)
+- Para o Spotify: o app do Spotify para Windows aberto
+
+INSTALAR
+Copie o conteudo da pasta "mods" deste zip para a pasta mods do jogo.
+(menyooStuff\plugins\RodaDeRadioMenu.dll so serve se voce usa o Menyoo DX12.)
+Abra o jogo (ou aperte Insert), entre num carro e segure Z.
+
+As logos das radios e a fonte do jogo nao vem no zip (sao da Rockstar).
+Sem elas a roda mostra os nomes. Para gerar as suas: veja o README do repositorio.
+
+Opcoes, teclas e creditos: https://github.com/Buzzacar0/roda-de-radio
+Fork do Radio Wheel de qub3d2 (MIT): https://github.com/qub3d2/gta6-radio-wheel
